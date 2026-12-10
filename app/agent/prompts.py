@@ -1,0 +1,1 @@
+REFUSAL_MESSAGE = "I don't know based on the available knowledge sources."

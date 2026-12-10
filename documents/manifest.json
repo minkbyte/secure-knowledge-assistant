@@ -1,0 +1,82 @@
+[
+  {
+    "document_id": "hr_policy_001",
+    "document_name": "Employee Leave Policy",
+    "relative_path": "hr/employee_leave_policy.txt",
+    "team": "HR",
+    "access_level": "restricted",
+    "version": "1.2",
+    "effective_date": "2026-01-01",
+    "document_type": "policy"
+  },
+  {
+    "document_id": "hr_conduct_001",
+    "document_name": "HR Code of Conduct",
+    "relative_path": "hr/code_of_conduct.txt",
+    "team": "HR",
+    "access_level": "restricted",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "document_type": "policy"
+  },
+  {
+    "document_id": "finance_expense_001",
+    "document_name": "Expense Reimbursement Guidelines",
+    "relative_path": "finance/expense_reimbursement.txt",
+    "team": "Finance",
+    "access_level": "restricted",
+    "version": "2.0",
+    "effective_date": "2026-02-01",
+    "document_type": "guideline"
+  },
+  {
+    "document_id": "finance_budget_001",
+    "document_name": "Budget Approval Process",
+    "relative_path": "finance/budget_approval.txt",
+    "team": "Finance",
+    "access_level": "restricted",
+    "version": "1.1",
+    "effective_date": "2026-01-15",
+    "document_type": "guideline"
+  },
+  {
+    "document_id": "it_runbook_001",
+    "document_name": "Application Restart Runbook",
+    "relative_path": "it/application_restart_runbook.txt",
+    "team": "IT",
+    "access_level": "restricted",
+    "version": "3.0",
+    "effective_date": "2026-03-01",
+    "document_type": "runbook"
+  },
+  {
+    "document_id": "it_password_001",
+    "document_name": "IT Password and Access Policy",
+    "relative_path": "it/password_policy.txt",
+    "team": "IT",
+    "access_level": "restricted",
+    "version": "1.4",
+    "effective_date": "2026-01-01",
+    "document_type": "policy"
+  },
+  {
+    "document_id": "company_holiday_policy",
+    "document_name": "Company Holiday Policy",
+    "relative_path": "public/company_holiday_policy.txt",
+    "team": "PUBLIC",
+    "access_level": "public",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "document_type": "policy"
+  },
+  {
+    "document_id": "remote_work_policy",
+    "document_name": "Remote Work Policy",
+    "relative_path": "public/remote_work_policy.txt",
+    "team": "PUBLIC",
+    "access_level": "public",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "document_type": "policy"
+  }
+]

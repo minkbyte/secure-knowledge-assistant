@@ -1,0 +1,37 @@
+[
+  {
+    "question": "What is the annual leave entitlement?",
+    "team": "HR",
+    "expected_document_id": "hr_policy_001",
+    "expected_section_id": "section_2",
+    "expected_answer_contains": "24"
+  },
+  {
+    "question": "What is the expense reimbursement limit for meals?",
+    "team": "Finance",
+    "expected_document_id": "finance_expense_001",
+    "expected_section_id": "section_2",
+    "expected_answer_contains": "500"
+  },
+  {
+    "question": "How do we restart the customer portal application?",
+    "team": "IT",
+    "expected_document_id": "it_runbook_001",
+    "expected_section_id": "section_2",
+    "expected_answer_contains": "portal-service"
+  },
+  {
+    "question": "How many paid public holidays does the company observe?",
+    "team": "HR",
+    "expected_document_id": "company_holiday_policy",
+    "expected_section_id": "section_2",
+    "expected_answer_contains": "10"
+  },
+  {
+    "question": "What is the capital expenditure CFO approval threshold?",
+    "team": "Finance",
+    "expected_document_id": "finance_budget_001",
+    "expected_section_id": "section_2",
+    "expected_answer_contains": "25000"
+  }
+]

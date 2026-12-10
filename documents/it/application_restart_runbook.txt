@@ -1,0 +1,10 @@
+# IT Application Restart Runbook
+
+## Application Restart
+To restart the customer portal application, stop the `portal-service` systemd unit, verify port 8080 is free, then start the unit and confirm health at `/health`.
+
+## Rollback
+If the application fails health checks after restart, roll back to the previous container image tagged `stable` and notify the on-call engineer.
+
+## Logging
+Capture the last 200 lines of application logs before restart and attach them to the incident ticket.
